@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:stonecutting",
+  "show_notification": false,
+  "ingredient": "minecraft:player_head",
+  "result": {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzU2MTE4NDY5NiwKICAicHJvZmlsZUlkIiA6ICI1ZTNlNWFjZGIxNWQ0NjRlOWM3MDNhODI4MDg3OGJhYyIsCiAgInByb2ZpbGVOYW1lIiA6ICJfbWludF9Tb2RhIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzMyZmE1NTQ4MzhhNWVkMjYzNGU1ZDNjNDZhM2VmMjdmYmU3NjE5NmU3NjQ0MjRmOGE3NGUwZTE0OWZlZDA1YjUiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "text": "ジャンル一覧",
+        "color": "yellow",
+        "bold": true
+      }
+    },
+    "count": 1
+  }
+}

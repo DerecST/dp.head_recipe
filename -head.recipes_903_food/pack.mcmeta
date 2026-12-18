@@ -1,0 +1,30 @@
+{
+  "pack": {
+    "pack_format": 121,
+    "min_format": [121],
+    "max_format": [121],
+    "description": {
+      "text": "Created By ",
+      "extra": [
+        {
+          "text": "Derec S.T. ",
+          "color": "dark_aqua"
+        },
+        {
+          "player": {
+            "name": "aoi_mint"
+          },
+          "object": "player"
+        },
+        {
+          "text": "\nSee "
+        },
+        {
+          "text": "READ ME",
+          "color": "gold"
+        },
+        " for terms of use."
+      ]
+    }
+  }
+}

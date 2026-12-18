@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:stonecutting",
+  "show_notification": false,
+  "ingredient": "minecraft:player_head",
+  "result": {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTIyNWEwMzI2YWE4Yzc3MWI4ZTJlOTAzYmUxNjg4MTEyZTAzZDc4M2U1NzYyNzZlY2EyY2MzMGE5NzU5ZjQxZSJ9fX0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "text": "Flower Pot (blue)",
+        "color": "yellow"
+      }
+    },
+    "count": 1
+  }
+}

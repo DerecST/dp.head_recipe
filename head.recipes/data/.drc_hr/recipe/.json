@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": false,
+  "group": "misc",
+  "category": "misc",
+  "pattern": [
+    " x ",
+    "x x",
+    " x "
+  ],
+  "key": {
+    "x": "#minecraft:planks"
+  },
+  "result": {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:custom_name": {
+        "text": "葵ちゃんヘッド",
+        "color": "dark_aqua",
+        "bold": true
+      },
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "ewogICJ0aW1lc3RhbXAiIDogMTc5NzQ5MzgxNTkyMSwKICAicHJvZmlsZUlkIiA6ICJlMzkwOTRmMjVhMTc0YTVjODc3NDNmYmU4Y2ZlNTAyMSIsCiAgInByb2ZpbGVOYW1lIiA6ICJhb2lfbWludCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS84MmYzYWRhMzc2MmJhZDJlNzljYmYyODkzMWRiOTNiYTYxMDAxZGNiNjNmOGE1ZjhmYmU2ZDc3OWZlMjUzMjk3IiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0KICB9Cn0="
+          }
+        ]
+      }
+    },
+    "count": 1
+  }
+}

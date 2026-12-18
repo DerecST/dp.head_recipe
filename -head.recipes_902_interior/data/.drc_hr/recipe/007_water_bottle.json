@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:stonecutting",
+  "show_notification": false,
+  "ingredient": "minecraft:player_head",
+  "result": {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYmFhMmEyYzVjYjkzNGQwMTJhMmI4YWEyZTIwNDU2ZjM3Mjc5Njg1ODAzMGM3MjIyNjU2YWIyYzU1NDg4NjU0NiJ9fX0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "text": "Water Bottle",
+        "color": "yellow"
+      }
+    },
+    "count": 1
+  }
+}
