@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:stonecutting",
+  "show_notification": false,
+  "ingredient": "minecraft:player_head",
+  "result": {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGQxMGFhNTE1MjJkM2Q2YTJkODIzMmVkODg2Yzc5OTg3ZTFlNTM5NTY2NDZkYWZiYWJkOWVkZGZmNjk4NiJ9fX0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "text": "植物一覧へ移動",
+        "color": "yellow",
+        "bold": true
+      }
+    },
+    "count": 1
+  }
+}

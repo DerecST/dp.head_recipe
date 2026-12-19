@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:stonecutting",
+  "show_notification": false,
+  "ingredient": "minecraft:player_head",
+  "result": {
+    "id": "minecraft:player_head",
+    "components": {
+      "minecraft:profile": {
+        "properties": [
+          {
+            "name": "textures",
+            "value": "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDg0MzdmZWU3NDljYmQ2OGYzNDQzYmIwNmU0NTA1OGE2ODdjMGZjYTk2NDM2Y2FkYjUzOGNhZDU5YjUyMTZjNiJ9fX0="
+          }
+        ]
+      },
+      "minecraft:custom_name": {
+        "text": "Beer Barrel",
+        "color": "yellow"
+      }
+    },
+    "count": 1
+  }
+}

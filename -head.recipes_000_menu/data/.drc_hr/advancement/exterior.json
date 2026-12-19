@@ -1,0 +1,13 @@
+{
+  "criteria": {
+    "craft_head": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": ".drc_hr:904_exterior"
+      }
+    }
+  },
+  "rewards": {
+    "function": ".drc_hr:datapack/exterior"
+  }
+}
